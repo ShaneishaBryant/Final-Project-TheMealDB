@@ -41,15 +41,50 @@
 
     <!-- Main Hero Section -->
     <main class="hero-section">
+
         <div class="hero-text">
             <h2>Less scrolling,<br>more cooking.</h2>
             <a href="#recipes" class="receipe-button">FIND RECIPES</a>
         </div>
 
         <div class="hero-image">
-            <!-- Replace src with your own food/cooking photo -->
-            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80" alt="Minimalist plated dish">
+            <img src="/Users/shaneishabryant/Documents/CTEC 149 Web Scripting/Final-Project-TheMealDB/premium_photo-1673580742890-4af144293960.avif" alt="Minimalist plated dish">
         </div>
+
+         <!--Receipe Browser and Filter Section-->
+        <section id="receipes" class="receipes-section">
+            <div class="receipes-header">
+                <h2 class="section-title">Find Your Next Meal</h2>
+                <p class="section-subtitle">Filter by dish name, ingredient, or category.</p>
+            </div>
+           
+            <!--Filter Controls-->
+            <div class="filter-bar">
+                <input
+                class="filter-input"
+                type="search"
+                id="search-input"
+                placeholder="Search meal or ingredients (e.g., chicken, garlic, pasta)..."
+                aria-label="Search meal or ingredient"
+                >
+
+                <select id="category-filter" class="filter-select" aria-label="Filter by category">
+                    <option value="all">All Categories</option>
+                </select>      
+                
+                <button type="button" id="reset-filters" class="receipe-button filter-reset">
+                    RESET
+                </button>
+            </div>
+
+            <!--Status Results-->
+            <p id="results-status" class="results-status">Loading recipes...</p>
+
+            <div id="recipe-list" class="recipe-grid"></div>
+        </section>
+
+
+
     </main>
 
 </body>
