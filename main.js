@@ -14,6 +14,16 @@ const resetButton = document.getElementById("reset-filters");
 const resultsStatus = document.getElementById("results-status");
 const recipeList = document.getElementById("recipe-list");
 
+
+const findRecipesBtn = document.getElementById("find-recipes-btn");
+
+if (findRecipesBtn && searchInput) {
+    findRecipesBtn.addEventListener("click", () => {
+        searchInput.scrollIntoView({ behavior: "smooth", block: "center" });
+        searchInput.focus({ preventScroll: true });
+    });
+}
+
 //converting raw TheMealDB meal objects into a local shape 
 function normalizeMeal(meal){
     const ingredients = [];
